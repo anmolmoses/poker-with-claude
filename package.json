@@ -1,0 +1,36 @@
+{
+  "name": "poker-with-claude",
+  "version": "1.0.0",
+  "description": "Play Texas Hold'em poker against Claude in Claude Code. Claude actually plays its own hand.",
+  "type": "module",
+  "bin": {
+    "poker-with-claude": "./src/index.js"
+  },
+  "files": [
+    "src/",
+    "CLAUDE.md",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "poker",
+    "claude",
+    "claude-code",
+    "texas-holdem",
+    "model-context-protocol",
+    "game",
+    "mcp-server"
+  ],
+  "author": "Anmol Moses",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anmolmoses/poker-with-claude"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  }
+}
